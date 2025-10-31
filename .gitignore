@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+ENV/
+.venv*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data and reports (exclude generated artifacts from VCS)
+/data/
+/reports/
+
+# Logs
+logs/
