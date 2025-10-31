@@ -6,6 +6,12 @@ A neat, end-to-end data analysis project that:
 - Produces exploratory data analysis (EDA) figures with Seaborn/Matplotlib.
 - Generates a simple HTML report with key summaries and charts.
 
+## Live Report
+
+After each push to main, the report is built and published via GitHub Pages:
+
+- https://zxay667.github.io/Dataanalysis1/
+
 ## Quickstart
 
 1. Create and activate a virtual environment (recommended):
